@@ -12,7 +12,17 @@ I’m currently building [ShowFloor](https://showfloor.ai) and running [Westches
 
 ## Interactive engineering
 
-I build browser simulations that make the inner workings of machines visible. Try a few hands-on experiments and take the results with you.
+<a href="https://alexandercolombo.github.io/#reel">
+<picture>
+  <source media="(max-width: 620px)" srcset="./in-motion-mobile.jpg">
+  <img alt="In Motion · A whale of light over the river and six scenes you can explore" src="./in-motion.jpg">
+</picture>
+</a>
+
+[**Watch In Motion**](https://alexandercolombo.github.io/#reel) to see six projects in 30 seconds. Pick a scene to step inside it. You can [draw in the sky](https://alexandercolombo.github.io/play/skyletter/), [ride a model train](https://alexandercolombo.github.io/play/snow-line/) or [fly past the lighthouse](https://alexandercolombo.github.io/play/nightwatch/).
+
+<details>
+<summary>Experiments with light, sound and timing</summary>
 
 <a href="https://alexandercolombo.github.io/">
 <picture>
@@ -24,6 +34,8 @@ I build browser simulations that make the inner workings of machines visible. Tr
 - [Compare five exposures in Darkroom ’79](https://alexandercolombo.github.io/play/darkroom-79/#test-strip). Slide between two prints and save the strip as a PNG.
 - [Record a phrase on the pipe organ](https://alexandercolombo.github.io/play/pipe-organ-3d/#record-roll). Edit the paper roll or export the notes as MIDI.
 - [Test a repair on the sorting floor](https://alexandercolombo.github.io/play/sorting-floor-3d/#repair-timing). Replay the same parcels with two repair schedules and inspect the event log.
+
+</details>
 
 <details>
 <summary>Three more experiments with print, sound and water</summary>
@@ -41,6 +53,15 @@ I build browser simulations that make the inner workings of machines visible. Tr
 
 </details>
 
+<details>
+<summary>Inside Skyletter, Afterlight, Nightwatch and The Snow Line</summary>
+
+### Skyletter
+
+[![A blue whale made of 6,656 lights swims above a city and its river.](./skyletter.jpg)](https://alexandercolombo.github.io/play/skyletter/)
+
+[Play the 30-second show](https://alexandercolombo.github.io/play/skyletter/) or [follow one light](https://alexandercolombo.github.io/play/skyletter/#follow) from the whale to the final letter. [Explore the light map](https://alexandercolombo.github.io/play/skyletter/#paths) to compare two ways of moving 6,656 lights and download every pair of coordinates. [Make a postcard](https://alexandercolombo.github.io/play/skyletter/#postcard) and the code on its edge carries the scenes, colors and pen strokes needed to replay it. Open [the paper boat](https://alexandercolombo.github.io/play/skyletter/#river) and [its reply](https://alexandercolombo.github.io/play/skyletter/#lighthouse) to see the last drawing become the opening scene.
+
 ### Afterlight and Nightwatch
 
 [![A lighthouse on Kestrel Island reflecting in the water under the northern lights.](./nightwatch.jpg)](https://alexandercolombo.github.io/play/nightwatch/)
@@ -56,6 +77,8 @@ I build browser simulations that make the inner workings of machines visible. Tr
 [Ride the train](https://alexandercolombo.github.io/play/snow-line/) or [build a railway](https://alexandercolombo.github.io/play/snow-line/#workshop). I use distance along the rails to synchronize the wheels, connecting rods and sound. A ticket saved as a PNG can return you to your chosen moment and camera angle.
 
 [Explore the full portfolio](https://alexandercolombo.github.io/)
+
+</details>
 
 ## Focus
 
