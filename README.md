@@ -49,6 +49,12 @@ I build browser simulations that make the inner workings of machines visible. Tr
 
 [Sculpt an island](https://alexandercolombo.github.io/play/cartographers-terrain/) and bring the same skyline into the 3D flight or [print it under a sky of your choice](https://alexandercolombo.github.io/play/starchart-41n/#trails). [Compare a single instant with three hours of starlight](https://alexandercolombo.github.io/#afterlight).
 
+### The Snow Line
+
+[![A miniature steam train crossing a snow-covered viaduct by moonlight.](./snow-line.jpg)](https://alexandercolombo.github.io/play/snow-line/)
+
+[Ride the train](https://alexandercolombo.github.io/play/snow-line/) or [build a railway](https://alexandercolombo.github.io/play/snow-line/#workshop). I use distance along the rails to synchronize the wheels, connecting rods and sound. A ticket saved as a PNG can return you to your chosen moment and camera angle.
+
 [Explore the full portfolio](https://alexandercolombo.github.io/)
 
 ## Focus
