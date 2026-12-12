@@ -41,6 +41,12 @@ I build browser simulations that make the inner workings of machines visible. Tr
 
 </details>
 
+### Skyletter
+
+[![A blue whale made of 6,656 lights swims above a city and its river.](./skyletter.jpg)](https://alexandercolombo.github.io/play/skyletter/)
+
+[Play the 30-second show](https://alexandercolombo.github.io/play/skyletter/) or [follow one light](https://alexandercolombo.github.io/play/skyletter/#follow) from the whale to the final letter. I built a browser editor that turns handwriting into a constellation. [Make a postcard](https://alexandercolombo.github.io/play/skyletter/#postcard) and the code on its edge carries the scenes, colors and pen strokes needed to replay it.
+
 ### Afterlight and Nightwatch
 
 [![A lighthouse on Kestrel Island reflecting in the water under the northern lights.](./nightwatch.jpg)](https://alexandercolombo.github.io/play/nightwatch/)
