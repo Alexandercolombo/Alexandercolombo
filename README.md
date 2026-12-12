@@ -21,7 +21,9 @@ I’m currently building [ShowFloor](https://showfloor.ai) and running [Westches
 
 [**Watch In Motion**](https://alexandercolombo.github.io/#reel) to see six projects in 30 seconds. Pick a scene to step inside it. You can [draw in the sky](https://alexandercolombo.github.io/play/skyletter/), [ride a model train](https://alexandercolombo.github.io/play/snow-line/) or [fly past the lighthouse](https://alexandercolombo.github.io/play/nightwatch/).
 
-[**Make a reel**](https://alexandercolombo.github.io/#cut) from twelve scenes. Choose three, pick a score and download a 15-second MP4. Open the original MP4 back in the editor to change the cut. It all happens in your browser.
+[**Make a reel**](https://alexandercolombo.github.io/#cut) from twelve projects. Choose three shots and a score, then save a 15-second film. [Design its poster](https://alexandercolombo.github.io/#poster) using any frame from each shot. Open the original PNG or MP4 in the editor to change the cut.
+
+[![Three posters made with the reel editor, showing night skies, snow globes and working machines](./posters.jpg)](https://alexandercolombo.github.io/#poster)
 
 [![The Snow Line, Nightwatch and Skyletter as miniature glass snow globes](./under-glass.jpg)](https://alexandercolombo.github.io/play/under-glass/)
 
