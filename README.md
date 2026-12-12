@@ -12,7 +12,7 @@ I’m currently building [ShowFloor](https://showfloor.ai) and running [Westches
 
 ## Interactive engineering
 
-I built eight browser simulations to make the inner workings of machines visible. Here are three experiments you can run.
+I built eight browser simulations to make the inner workings of machines visible. Try a few hands-on experiments and take the results with you.
 
 <a href="https://alexandercolombo.github.io/">
 <picture>
@@ -24,6 +24,22 @@ I built eight browser simulations to make the inner workings of machines visible
 - [Compare five exposures in Darkroom ’79](https://alexandercolombo.github.io/play/darkroom-79/#test-strip). Slide between two prints and save the strip as a PNG.
 - [Record a phrase on the pipe organ](https://alexandercolombo.github.io/play/pipe-organ-3d/#record-roll). Edit the paper roll or export the notes as MIDI.
 - [Test a repair on the sorting floor](https://alexandercolombo.github.io/play/sorting-floor-3d/#repair-timing). Replay the same parcels with two repair schedules and inspect the event log.
+
+<details>
+<summary>Three more experiments with print, sound and water</summary>
+
+<a href="https://alexandercolombo.github.io/">
+<picture>
+  <source media="(max-width: 620px)" srcset="./mechanisms-mobile.jpg">
+  <img alt="Linotype with a two-ink front page, a pocket watch with a beat meter and the canal powerhouse with a grid frequency chart." src="./mechanisms.jpg">
+</picture>
+</a>
+
+- [Set the front page in Linotype ’52](https://alexandercolombo.github.io/play/linotype-52/#front-page). Cast your headline and save a two-ink newspaper as a PNG.
+- [Tune a pocket watch by ear](https://alexandercolombo.github.io/play/watchmakers-bench/#beat-school). Hide the meter and compare the original and adjusted beats in one WAV.
+- [Balance the grid at North Reach](https://alexandercolombo.github.io/play/canal-lock-3d/#dispatch). Test four turbine settings against changing demand and download the 320 readings as CSV.
+
+</details>
 
 [Explore all eight simulations](https://alexandercolombo.github.io/)
 
