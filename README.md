@@ -10,6 +10,23 @@ I’m currently building [ShowFloor](https://showfloor.ai) and running [Westches
 - **[PermitBeam](https://permitbeam.com):** property-record intelligence built around official New York City and Lower Westchester data, ranked review, and source-cited reporting.
 - **[WestchesterAI](https://westchesterai.com/work):** selected websites, automation, and custom software built around practical business problems.
 
+## Interactive engineering
+
+I built eight browser simulations to make the inner workings of machines visible. Here are three experiments you can run.
+
+<a href="https://alexandercolombo.github.io/">
+<picture>
+  <source media="(max-width: 620px)" srcset="./interactive-labs-mobile.jpg">
+  <img alt="A photographic enlarger above five test prints, an organ above a recorded score and a parcel conveyor above two repair simulations." src="./interactive-labs.jpg">
+</picture>
+</a>
+
+- [Compare five exposures in Darkroom ’79](https://alexandercolombo.github.io/play/darkroom-79/#test-strip). Slide between two prints and save the strip as a PNG.
+- [Record a phrase on the pipe organ](https://alexandercolombo.github.io/play/pipe-organ-3d/#record-roll). Edit the paper roll or export the notes as MIDI.
+- [Test a repair on the sorting floor](https://alexandercolombo.github.io/play/sorting-floor-3d/#repair-timing). Replay the same parcels with two repair schedules and inspect the event log.
+
+[Explore all eight simulations](https://alexandercolombo.github.io/)
+
 ## Focus
 
 Full-stack product development · AI-enabled workflows · data ingestion and review systems · workflow automation · web performance and production troubleshooting
