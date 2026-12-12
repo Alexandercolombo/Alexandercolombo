@@ -12,7 +12,7 @@ I’m currently building [ShowFloor](https://showfloor.ai) and running [Westches
 
 ## Interactive engineering
 
-I built eight browser simulations to make the inner workings of machines visible. Try a few hands-on experiments and take the results with you.
+I build browser simulations that make the inner workings of machines visible. Try a few hands-on experiments and take the results with you.
 
 <a href="https://alexandercolombo.github.io/">
 <picture>
@@ -41,7 +41,13 @@ I built eight browser simulations to make the inner workings of machines visible
 
 </details>
 
-[Explore all eight simulations](https://alexandercolombo.github.io/)
+### Afterlight
+
+[![Three hours of star trails circle Polaris above the peaks and lighthouse of Kestrel Island.](./afterlight.jpg)](https://alexandercolombo.github.io/#afterlight)
+
+I connected a terrain editor to a planetarium. [Sculpt an island](https://alexandercolombo.github.io/play/cartographers-terrain/), then [print it under a sky of your choice](https://alexandercolombo.github.io/play/starchart-41n/#trails). The ridgeline follows the land you shaped. The star trails follow the observing location and time.
+
+[Explore the full portfolio](https://alexandercolombo.github.io/)
 
 ## Focus
 
