@@ -41,11 +41,13 @@ I build browser simulations that make the inner workings of machines visible. Tr
 
 </details>
 
-### Afterlight
+### Afterlight and Nightwatch
 
-[![Three hours of star trails circle Polaris above the peaks and lighthouse of Kestrel Island.](./afterlight.jpg)](https://alexandercolombo.github.io/#afterlight)
+[![A lighthouse on Kestrel Island reflecting in the water under the northern lights.](./nightwatch.jpg)](https://alexandercolombo.github.io/play/nightwatch/)
 
-I connected a terrain editor to a planetarium. [Sculpt an island](https://alexandercolombo.github.io/play/cartographers-terrain/), then [print it under a sky of your choice](https://alexandercolombo.github.io/play/starchart-41n/#trails). The ridgeline follows the land you shaped. The star trails follow the observing location and time.
+[Fly around the lighthouse in Nightwatch](https://alexandercolombo.github.io/play/nightwatch/). I built the island, programmed the moving light and reflections, and composed a 24-second score for the flight. Pause anywhere to look around or save a still.
+
+[Sculpt an island](https://alexandercolombo.github.io/play/cartographers-terrain/) and bring the same skyline into the 3D flight or [print it under a sky of your choice](https://alexandercolombo.github.io/play/starchart-41n/#trails). [Compare a single instant with three hours of starlight](https://alexandercolombo.github.io/#afterlight).
 
 [Explore the full portfolio](https://alexandercolombo.github.io/)
 
