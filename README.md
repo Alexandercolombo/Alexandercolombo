@@ -45,7 +45,7 @@ I build browser simulations that make the inner workings of machines visible. Tr
 
 [![A blue whale made of 6,656 lights swims above a city and its river.](./skyletter.jpg)](https://alexandercolombo.github.io/play/skyletter/)
 
-[Play the 30-second show](https://alexandercolombo.github.io/play/skyletter/) or [follow one light](https://alexandercolombo.github.io/play/skyletter/#follow) from the whale to the final letter. [Explore the light map](https://alexandercolombo.github.io/play/skyletter/#paths) to compare two ways of moving 6,656 lights and download every pair of coordinates. [Make a postcard](https://alexandercolombo.github.io/play/skyletter/#postcard) and the code on its edge carries the scenes, colors and pen strokes needed to replay it.
+[Play the 30-second show](https://alexandercolombo.github.io/play/skyletter/) or [follow one light](https://alexandercolombo.github.io/play/skyletter/#follow) from the whale to the final letter. [Explore the light map](https://alexandercolombo.github.io/play/skyletter/#paths) to compare two ways of moving 6,656 lights and download every pair of coordinates. [Make a postcard](https://alexandercolombo.github.io/play/skyletter/#postcard) and the code on its edge carries the scenes, colors and pen strokes needed to replay it. Open [the paper boat](https://alexandercolombo.github.io/play/skyletter/#river) and [its reply](https://alexandercolombo.github.io/play/skyletter/#lighthouse) to see the last drawing become the opening scene.
 
 ### Afterlight and Nightwatch
 
