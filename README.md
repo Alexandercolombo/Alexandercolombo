@@ -1,6 +1,6 @@
 # Alex Colombo
 
-I build practical web products, interactive software, and automated workflows by orchestrating multi-model AI agents—pairing clear specs, isolated branches, automated browser verification, and cross-model review to ship team-scale software quickly and reliably.
+I build practical web products, interactive software, and automated workflows by orchestrating multi-model AI agents. Every project pairs clear specs, isolated branches, automated browser verification, and cross-model review to ship team-scale software quickly and reliably.
 
 I’m currently building [ShowFloor](https://showfloor.ai) and running [WestchesterAI](https://westchesterai.com) in Westchester County, New York. Most production code lives in private repositories, so this profile focuses on shipped products, interactive systems, and the orchestration workflows behind them.
 
@@ -74,7 +74,7 @@ I’m currently building [ShowFloor](https://showfloor.ai) and running [Westches
 
 [![A lighthouse on Kestrel Island reflecting in the water under the northern lights.](./nightwatch.jpg)](https://alexandercolombo.github.io/play/nightwatch/)
 
-[Fly around the lighthouse in Nightwatch](https://alexandercolombo.github.io/play/nightwatch/). An interactive 3D flight around Kestrel Island with a sweeping beacon, water reflections, real star-catalog placement, and a 24-second procedural score—built and browser-verified through our multi-model agent workflow. Pause anywhere to look around or save a still.
+[Fly around the lighthouse in Nightwatch](https://alexandercolombo.github.io/play/nightwatch/). An interactive 3D flight around Kestrel Island with a sweeping beacon, water reflections, real star-catalog placement, and a 24-second procedural score, built and browser-verified through our multi-model agent workflow. Pause anywhere to look around or save a still.
 
 [Sculpt an island](https://alexandercolombo.github.io/play/cartographers-terrain/) and bring the same skyline into the 3D flight or [print it under a sky of your choice](https://alexandercolombo.github.io/play/starchart-41n/#trails). [Compare a single instant with three hours of starlight](https://alexandercolombo.github.io/#afterlight).
 
