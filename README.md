@@ -1,8 +1,8 @@
 # Alex Colombo
 
-I build practical software for businesses—web products, workflow automation, and data systems that turn messy processes into usable tools.
+I build practical web products, interactive software, and automated workflows by orchestrating multi-model AI agents—pairing clear specs, isolated branches, automated browser verification, and cross-model review to ship team-scale software quickly and reliably.
 
-I’m currently building [ShowFloor](https://showfloor.ai) and running [WestchesterAI](https://westchesterai.com) in Westchester County, New York. Most production code lives in private repositories, so this profile focuses on selected products and the problems they solve.
+I’m currently building [ShowFloor](https://showfloor.ai) and running [WestchesterAI](https://westchesterai.com) in Westchester County, New York. Most production code lives in private repositories, so this profile focuses on shipped products, interactive systems, and the orchestration workflows behind them.
 
 ## Selected work
 
@@ -74,7 +74,7 @@ I’m currently building [ShowFloor](https://showfloor.ai) and running [Westches
 
 [![A lighthouse on Kestrel Island reflecting in the water under the northern lights.](./nightwatch.jpg)](https://alexandercolombo.github.io/play/nightwatch/)
 
-[Fly around the lighthouse in Nightwatch](https://alexandercolombo.github.io/play/nightwatch/). I built the island, programmed the moving light and reflections, and composed a 24-second score for the flight. Pause anywhere to look around or save a still.
+[Fly around the lighthouse in Nightwatch](https://alexandercolombo.github.io/play/nightwatch/). An interactive 3D flight around Kestrel Island with a sweeping beacon, water reflections, real star-catalog placement, and a 24-second procedural score—built and browser-verified through our multi-model agent workflow. Pause anywhere to look around or save a still.
 
 [Sculpt an island](https://alexandercolombo.github.io/play/cartographers-terrain/) and bring the same skyline into the 3D flight or [print it under a sky of your choice](https://alexandercolombo.github.io/play/starchart-41n/#trails). [Compare a single instant with three hours of starlight](https://alexandercolombo.github.io/#afterlight).
 
@@ -82,7 +82,7 @@ I’m currently building [ShowFloor](https://showfloor.ai) and running [Westches
 
 [![A miniature steam train crossing a snow-covered viaduct by moonlight.](./snow-line.jpg)](https://alexandercolombo.github.io/play/snow-line/)
 
-[Ride the train](https://alexandercolombo.github.io/play/snow-line/) or [build a railway](https://alexandercolombo.github.io/play/snow-line/#workshop). I use distance along the rails to synchronize the wheels, connecting rods and sound. A ticket saved as a PNG can return you to your chosen moment and camera angle.
+[Ride the train](https://alexandercolombo.github.io/play/snow-line/) or [build a railway](https://alexandercolombo.github.io/play/snow-line/#workshop). Distance along the rails drives the wheels, connecting rods, and synced audio in lockstep. A ticket saved as a PNG returns you to your exact moment and camera angle.
 
 [Explore the full portfolio](https://alexandercolombo.github.io/)
 
@@ -90,9 +90,9 @@ I’m currently building [ShowFloor](https://showfloor.ai) and running [Westches
 
 ## Focus
 
-Full-stack product development · AI-enabled workflows · data ingestion and review systems · workflow automation · web performance and production troubleshooting
+Multi-agent orchestration & verification · full-stack product delivery · data ingestion and review systems · workflow automation · web performance and production troubleshooting
 
-**Core tools:** TypeScript, React, Next.js, Node.js, Python, PostgreSQL, Supabase, GitHub Actions, Vercel, and DigitalOcean.
+**Core stack & workflow:** Multi-model coding and QA agents (Claude, Codex, Gemini), Playwright browser verification, TypeScript, React, Next.js, Node.js, Python, PostgreSQL, Supabase, GitHub Actions, Vercel, and DigitalOcean.
 
 I’m open to selected product, automation, web application, and technical rescue work.
 
