@@ -10,6 +10,14 @@ I’m currently building [ShowFloor](https://showfloor.ai) and running [Westches
 - **[PermitBeam](https://permitbeam.com):** property-record intelligence built around official New York City and Lower Westchester data, ranked review, and source-cited reporting.
 - **[WestchesterAI](https://westchesterai.com/work):** selected websites, automation, and custom software built around practical business problems.
 
+## Product video and motion design
+
+[![Four frames from the 32-second motion reel. A floor plan, hardware cutaway, elevation model and pop-up cabin.](./product-motion.jpg)](https://alexandercolombo.github.io/#motion)
+
+[**Watch the 32-second reel**](https://alexandercolombo.github.io/#motion) or [explore 13 styles](https://alexandercolombo.github.io/colombo-motion/#screening-room). I make app walkthroughs, product ads and animated explainers. For ShowFloor, I cut real screens into a vertical video showing how a homeowner previews a floor in their garage.
+
+[Motion design résumé (PDF)](https://alexandercolombo.github.io/resumes/resume-motion.pdf)
+
 ## Interactive engineering
 
 <a href="https://alexandercolombo.github.io/#reel">
@@ -94,6 +102,6 @@ Multi-agent orchestration & verification · full-stack product delivery · data 
 
 **Core stack & workflow:** Multi-model coding and QA agents (Claude, Codex, Gemini), Playwright browser verification, TypeScript, React, Next.js, Node.js, Python, PostgreSQL, Supabase, GitHub Actions, Vercel, and DigitalOcean.
 
-I’m open to selected product, automation, web application, and technical rescue work.
+I’m open to selected product, automation, web application, motion design, and technical rescue work.
 
 [View selected work](https://westchesterai.com/work) · [Learn about WestchesterAI](https://westchesterai.com)
