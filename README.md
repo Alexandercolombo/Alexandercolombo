@@ -12,9 +12,9 @@ I’m currently building [ShowFloor](https://showfloor.ai) and running [Westches
 
 ## Product video and motion design
 
-[![Four frames from the 32-second motion reel. A whale made of light, a floor plan, ShowFloor and a mobile banking concept.](./product-motion.jpg)](https://alexandercolombo.github.io/#motion)
+[![Four frames from the 32-second motion reel. A whale made of light, handwritten task notes, ShowFloor and a payment split.](./product-motion.jpg)](https://alexandercolombo.github.io/#motion)
 
-[**Watch the 32-second reel**](https://alexandercolombo.github.io/#motion) or [explore 13 styles](https://alexandercolombo.github.io/colombo-motion/#screening-room). I make app walkthroughs, product ads and animated explainers. For ShowFloor, I cut real screens into a vertical video showing how a homeowner previews a floor in their garage.
+[**Watch the 32-second reel**](https://alexandercolombo.github.io/#motion) or [explore 14 studies](https://alexandercolombo.github.io/colombo-motion/#screening-room). I make app walkthroughs, product ads and animated explainers. For ShowFloor, I cut real screens into a vertical video showing how a homeowner previews a floor in their garage.
 
 [Motion design résumé (PDF)](https://alexandercolombo.github.io/resumes/resume-motion.pdf)
 
